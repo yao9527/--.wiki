@@ -6,7 +6,7 @@
 |age|int|是|
 |nickname|string|否|
 
-[我是超链接:](http://www.baidu.com)
+[我是超链接](http://www.baidu.com)
 
 #### 返回示例
 ```
